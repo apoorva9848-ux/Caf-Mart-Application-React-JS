@@ -1,0 +1,76 @@
+GET http://localhost:4005/userapi/getusers
+###
+POST http://localhost:4005/userapi/login
+Content-Type: application/json
+
+{
+    "username":"Apoorva",
+    "password":"Apoorva"
+}
+###
+
+POST http://localhost:4005/userapi/create
+Content-Type: application/json
+
+{
+    "username":"Apoorva12",
+    "password":"Apoorva",
+    "email":"apoorva@gmail.com",
+    "phno":9848004461
+}
+
+###
+
+PUT http://localhost:4005/userapi/update/Apoorva12
+Content-Type: application/json
+
+{
+    "username":"Apoorva12",
+    "password":"Apoorva",
+    "email":"apoorva1827@gmail.com",
+    "phno":9848004461
+}
+###
+
+DELETE http://localhost:4005/userapi/delete/6
+
+###
+GET http://localhost:4005/proapi/getproducts
+###
+GET http://localhost:4005/proapi/getproduct/2
+###
+
+POST http://localhost:4005/proapi/create
+Content-Type: application/json
+
+{
+    "pid": 31,
+    "title": "Skin Care Kit",
+    "Category": "products",
+    "price": 980.00,
+    "Discription": "Face & Body Wash, Scrub",
+    "img": "https://m.media-amazon.com/images/I/611YT+XjwKL._SX679_PIbundle-3,TopRight,0,0_AA679SH20_.jpg"
+}
+
+###
+POST http://localhost:4005/cartapi/createcartpro
+Content-Type: application/json
+
+{
+    "pid": 11,
+    "title": "Skin Care Kit"
+}
+
+###
+PUT http://localhost:4005/proapi/update/1
+Content-Type: application/json
+
+{
+    "pid": 1,
+    "name": "Guitar",
+    "Category": "Musical Instrument",
+    "price": 7000
+}
+###
+
+DELETE http://localhost:4005/proapi/delete/2

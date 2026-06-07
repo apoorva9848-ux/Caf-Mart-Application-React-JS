@@ -1,0 +1,134 @@
+.brand {
+    color: #76581b;
+    font-size: 45px;
+
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.head {
+    background-color: #EDB765;
+    /* opacity: 80%; */
+}
+
+.navbar-nav {
+    margin-left: auto;
+    /* font-size: 22px; */
+}
+
+.scroll-img {
+    height: auto;
+    width: 100%;
+    border-radius: 50PX;
+    position: absolute;
+    background-size: cover;
+    /* Cover the entire container with the image */
+    background-position: center;
+}
+
+.nav-link {
+    color: #fff;
+    /* margin-right: 20px; */
+}
+
+.bg {
+    background-color: #76581b;
+
+}
+
+.caption {
+    font-family: 'Brush Script MT', cursive;
+}
+
+.carousel {
+    border-radius: 50PX;
+    background-color: #d2ba96;
+    height: 393px;
+}
+
+.cat {
+    width: 60%;
+}
+
+.user {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.bt-tt {
+    color: #e6c492;
+}
+
+.bt-tt1 {
+    color: #e6c492;
+    text-decoration: none;
+}
+
+.subtitle {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+}
+
+.subtitle2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 44px;
+}
+
+.catimg {
+    width: 160px;
+    height: auto
+}
+
+.bt-tt1:hover {
+    font-size: 28px;
+    /* increase font size on hover */
+    color: #352401;
+    text-decoration: underline;
+}
+
+.signup {
+    width: 40%;
+    font-size: 25px;
+}
+
+.submit {
+    font-size: 30px;
+}
+
+.loginimg {
+    width: 35%;
+}
+
+.content {
+    text-align: justify;
+}
+
+.viewall {
+    background-color: initial;
+    background-image: linear-gradient(-180deg, #3f1e0b, rgb(164, 115, 78));
+    border-radius: 6px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0 2px 4px;
+    color: #FFFFFF;
+    cursor: pointer;
+    display: inline-block;
+    font-family: Inter, -apple-system, system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
+    height: 40px;
+    line-height: 40px;
+    outline: 0;
+    overflow: hidden;
+    padding: 0 20px;
+    pointer-events: auto;
+    position: relative;
+    text-align: center;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+    vertical-align: top;
+    white-space: nowrap;
+    width: 100%;
+    z-index: 9;
+    border: 0;
+    transition: box-shadow .2s;
+}
+
+.viewall:hover {
+    box-shadow: #76581b 0 3px 8px;
+}
